@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="primary_dark">#071739</color>
+    <color name="secondary_grayblue">#4B6382</color>
+    <color name="light_soft">#CDD5D8</color>
+    <color name="accent_brown">#A68868</color>
+    <color name="accent_beige">#E3C39D</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="background_app">#071739</color>
+    <color name="surface_card">#CDD5D8</color>
+    <color name="text_light">#E3C39D</color>
+    <color name="text_dark">#071739</color>
+    <color name="text_muted">#4B6382</color>
+    <color name="button_primary">#A68868</color>
+    <color name="button_text">#071739</color>
+    <color name="input_background">#CDD5D8</color>
+    <color name="toolbar_background">#071739</color>
+    <color name="toolbar_text">#E3C39D</color>
 </resources>

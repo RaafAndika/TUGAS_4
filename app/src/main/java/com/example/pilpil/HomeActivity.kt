@@ -18,6 +18,7 @@ class HomeActivity : AppCompatActivity() {
         val btnCamera = findViewById<Button>(R.id.btnCamera)
         val btnShareText = findViewById<Button>(R.id.btnShareText)
         val btnNews = findViewById<Button>(R.id.btnNews)
+        val btnDaftarMenu = findViewById<Button>(R.id.btnDaftarMenu)
         val btnLogout = findViewById<Button>(R.id.btnLogout)
 
         btnMap.setOnClickListener {
@@ -60,6 +61,11 @@ class HomeActivity : AppCompatActivity() {
             } catch (e: Exception) {
                 Toast.makeText(this, "Browser tidak ditemukan", Toast.LENGTH_SHORT).show()
             }
+        }
+
+        btnDaftarMenu.setOnClickListener {
+            val intent = Intent(this, MenuActivity::class.java)
+            startActivity(intent)
         }
 
         btnLogout.setOnClickListener {
